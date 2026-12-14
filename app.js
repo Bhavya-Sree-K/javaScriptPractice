@@ -125,7 +125,7 @@
 
 //error handling using try,catch,finally and throws
 
-let age=15;
+let age=23;
 try{
     if(age<18){
     throw new Error("you are not eligible");
